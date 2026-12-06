@@ -17,6 +17,6 @@ updatedDate: 2026-12-05T00:00:00Z
 locale: en
 translationServiceId: 104
 featuredImage:
-  src: /images/placeholder-service.svg
-  alt: Abstract illustration of wastewater quality monitoring
+  src: /images/service/pemantauan-kualitas-air-limbah-01.webp
+  alt: Ilustration of water quality monitoring
 ---

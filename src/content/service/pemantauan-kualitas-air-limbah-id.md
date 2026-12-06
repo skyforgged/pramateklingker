@@ -17,6 +17,6 @@ updatedDate: 2026-12-05T00:00:00Z
 locale: id
 translationServiceId: 105
 featuredImage:
-  src: /images/placeholder-service.svg
-  alt: Ilustrasi abstrak pemantauan kualitas air limbah
+  src: /images/service/pemantauan-kualitas-air-limbah-01.webp
+  alt: Ilustrasi pemantauan kualitas air limbah
 ---
